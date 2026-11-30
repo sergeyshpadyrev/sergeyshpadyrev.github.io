@@ -18,8 +18,10 @@ export default async function Home() {
       getNoteSummaries(),
       getVideoSections(),
     ]);
-  const videos =
-    videoSections.find((section) => section.id === 'airat')?.videos.slice(0, 2) ?? [];
+  const allVideos = videoSections.flatMap((section) => section.videos);
+  const videos = ['airat1', 'isst1'].flatMap((id) =>
+    allVideos.find((video) => video.id === id) ?? [],
+  );
 
   return (
     <>
