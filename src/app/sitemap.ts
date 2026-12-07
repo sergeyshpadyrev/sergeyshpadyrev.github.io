@@ -21,6 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: absoluteUrl('/'), changeFrequency: 'weekly', priority: 1 },
+    { url: absoluteUrl('/manifest/'), changeFrequency: 'monthly', priority: 0.9 },
     { url: absoluteUrl('/posts/'), changeFrequency: 'weekly', priority: 0.9 },
     { url: absoluteUrl('/notes/'), changeFrequency: 'weekly', priority: 0.9 },
     { url: absoluteUrl('/books/'), changeFrequency: 'monthly', priority: 0.8 },
