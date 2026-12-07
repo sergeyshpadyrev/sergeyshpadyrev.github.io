@@ -19,8 +19,8 @@ export default async function Home() {
       getVideoSections(),
     ]);
   const allVideos = videoSections.flatMap((section) => section.videos);
-  const videos = ['airat1', 'isst1'].flatMap((id) =>
-    allVideos.find((video) => video.id === id) ?? [],
+  const videos = ['airat1', 'isst1'].flatMap(
+    (id) => allVideos.find((video) => video.id === id) ?? []
   );
 
   return (
@@ -34,7 +34,7 @@ export default async function Home() {
             name: siteName,
             url: absoluteUrl('/'),
             image: absoluteUrl('/images/avatar.webp'),
-            jobTitle: 'Инженер-программист и философ-публицист',
+            jobTitle: 'Инженер и философ',
             sameAs: [
               'https://t.me/+aoQm0ISH-3g4MTE0',
               'https://vk.com/club231375709',

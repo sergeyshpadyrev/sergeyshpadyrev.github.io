@@ -30,12 +30,12 @@ const useRender = (
       <div className={style.content}>
         <div className={style.header}>
           <h1 className={style.title}>Сергей Шпадырев</h1>
-          <h2 className={style.subtitle}>Инженер-программист и философ-публицист</h2>
+          <h2 className={style.subtitle}>Инженер и философ</h2>
         </div>
         <p className={style.description}>
-          На этом сайте собраны все мои публикации, эссе, заметки, видео и ссылки на мои каналы
+          На этом сайте собраны все мои публикации, эссе, заметки, видео, ссылки и прочие материалы.
+          В основе всей моей деятельности лежит сформулированный мною манифест
         </p>
-        <p className={style.description}>В основу всей своей деятельности я положил свой манифест</p>
         <Link href="/manifest" className={style.button}>
           Открыть манифест
         </Link>
