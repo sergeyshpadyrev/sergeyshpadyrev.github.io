@@ -2,7 +2,7 @@ import type { Props } from './types';
 
 const communityCircles = [
   {
-    name: 'Ближний круг - Сподвижники',
+    name: 'Ближний круг "Ученики"',
     description: 'Закрытые пространства для общения',
     links: [
       {
@@ -16,7 +16,7 @@ const communityCircles = [
     ],
   },
   {
-    name: 'Средний круг - Сторонники',
+    name: 'Средний круг "Подписчики"',
     description: 'Открытые пространства с заметками и анонсами',
     links: [
       {
@@ -34,7 +34,7 @@ const communityCircles = [
     ],
   },
   {
-    name: 'Большой круг - Читатели',
+    name: 'Большой круг "Читатели"',
     description: 'Площадки с публикациями и переводами моих текстов',
     links: [
       {
@@ -56,7 +56,7 @@ const communityCircles = [
     ],
   },
   {
-    name: 'Внешний круг - Площадки',
+    name: 'Внешний круг "Площадки"',
     description: 'Сообщества и организации, где я выступаю',
     links: [
       {
