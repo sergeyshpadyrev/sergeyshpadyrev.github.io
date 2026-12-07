@@ -5,7 +5,7 @@ const useStyle = () => ({
   title: 'font-display text-3xl text-[#1f1a12] sm:text-4xl',
   description: 'max-w-2xl text-base leading-relaxed text-[#4c4134] sm:text-lg',
   button:
-    'inline-flex shrink-0 items-center justify-center rounded-full border border-[#1f1a12] bg-[#1f1a12] px-6 py-2.5 text-sm font-semibold uppercase tracking-[0.14em] text-[#f6f1e8] shadow-[0_16px_30px_rgba(31,26,18,0.18)] transition hover:-translate-y-0.5 hover:bg-[#2c251b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1f1a12]',
+    'inline-flex shrink-0 self-center items-center justify-center rounded-full border border-[#1f1a12] bg-[#1f1a12] px-6 py-2.5 text-sm font-semibold uppercase tracking-[0.14em] text-[#f6f1e8] shadow-[0_16px_30px_rgba(31,26,18,0.18)] transition hover:-translate-y-0.5 hover:bg-[#2c251b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1f1a12] md:self-auto',
 });
 
 export default useStyle;

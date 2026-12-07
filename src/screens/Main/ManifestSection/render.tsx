@@ -15,9 +15,9 @@ const useRender = (
   return (
     <section className={style.section}>
       <div className={style.content}>
-        <h2 className={style.title}>Манифест моей деятельности</h2>
+        <h2 className={style.title}>Манифест</h2>
         <p className={style.description}>
-          Свою деятельность я основываю на сформулированном мною манифесте
+          В основу всей своей деятельности я положил свой манифест
         </p>
       </div>
       <Link href="/manifest" className={style.button}>
