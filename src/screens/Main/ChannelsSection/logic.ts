@@ -21,7 +21,7 @@ const communityCircles = [
     links: [
       {
         label: 'Телеграм',
-        href: 'https://t.me/+aoQm0ISH-3g4MTE0',
+        href: 'https://t.me/essaurgey',
       },
       {
         label: 'MAX',
