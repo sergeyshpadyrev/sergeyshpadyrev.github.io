@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 import type useLogic from './logic';
 import type useStyle from './style';
@@ -34,6 +35,10 @@ const useRender = (
         <p className={style.description}>
           На этом сайте собраны все мои публикации, эссе, заметки, видео и ссылки на мои каналы
         </p>
+        <p className={style.description}>В основу всей своей деятельности я положил свой манифест</p>
+        <Link href="/manifest" className={style.button}>
+          Открыть манифест
+        </Link>
       </div>
     </section>
   );

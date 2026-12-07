@@ -7,7 +7,6 @@ import ChannelsSection from './ChannelsSection';
 import CourseSection from './CourseSection';
 import DevelopmentSection from './DevelopmentSection';
 import HeroSection from './HeroSection';
-import ManifestSection from './ManifestSection';
 import MusicSection from './MusicSection';
 import NotesSection from './NotesSection';
 import PathsPreview from './PathsPreview';
@@ -30,7 +29,6 @@ const useRender = (
 
       <div className={style.container}>
         <HeroSection />
-        <ManifestSection />
         <BooksSection books={props.books} />
         <PostsSection posts={props.posts} />
         <PathsPreview paths={props.paths} />

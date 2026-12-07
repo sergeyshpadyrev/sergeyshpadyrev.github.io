@@ -10,6 +10,8 @@ const useStyle = () => ({
   title: 'font-display text-4xl leading-tight text-[#1f1a12] sm:text-5xl lg:text-6xl',
   subtitle: 'text-lg text-[#3f3529] sm:text-xl lg:text-2xl',
   description: 'max-w-2xl text-base leading-relaxed text-[#4c4134] sm:text-lg lg:text-xl',
+  button:
+    'inline-flex items-center justify-center rounded-full border border-[#1f1a12] bg-[#1f1a12] px-6 py-2.5 text-sm font-semibold uppercase tracking-[0.14em] text-[#f6f1e8] shadow-[0_16px_30px_rgba(31,26,18,0.18)] transition hover:-translate-y-0.5 hover:bg-[#2c251b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1f1a12]',
 });
 
 export default useStyle;
