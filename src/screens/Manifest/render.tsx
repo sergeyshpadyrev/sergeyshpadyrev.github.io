@@ -2,8 +2,6 @@ import Link from 'next/link';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
-import type useLogic from './logic';
-import type useStyle from './style';
 import type { Props } from './types';
 
 const markdownComponents = {
@@ -46,11 +44,7 @@ const markdownComponents = {
   ),
 };
 
-const useRender = (
-  props: Props,
-  logic: ReturnType<typeof useLogic>,
-  style: ReturnType<typeof useStyle>,
-) => (
+const useRender = (props: Props) => (
   <main className="relative min-h-screen overflow-hidden bg-[#f6f1e8] text-[#1f1a12]">
     <div className="pointer-events-none absolute -left-24 top-[-10rem] h-[28rem] w-[28rem] rounded-full bg-[#f2c07d]/50 blur-[120px] float-slow" />
     <div className="pointer-events-none absolute right-[-12rem] top-32 h-[30rem] w-[30rem] rounded-full bg-[#c9d9c1]/60 blur-[140px]" />
