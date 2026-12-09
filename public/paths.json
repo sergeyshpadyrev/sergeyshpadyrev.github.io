@@ -10,16 +10,20 @@
     },
     "additionalPosts": [
       {
-        "id": "04_procrastination",
-        "image": "/images/procrast.webp"
+        "id": "74_life_engineering",
+        "image": "/images/poster55.webp"
+      },
+      {
+        "id": "52_three_resources",
+        "image": "/images/poster35.webp"
       },
       {
         "id": "18_managment_panel",
         "image": "/images/panel.webp"
       },
       {
-        "id": "52_three_resources",
-        "image": "/images/poster35.webp"
+        "id": "04_procrastination",
+        "image": "/images/procrast.webp"
       }
     ],
     "sections": []
