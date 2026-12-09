@@ -20,10 +20,6 @@
       {
         "id": "18_managment_panel",
         "image": "/images/panel.webp"
-      },
-      {
-        "id": "04_procrastination",
-        "image": "/images/procrast.webp"
       }
     ],
     "sections": []
