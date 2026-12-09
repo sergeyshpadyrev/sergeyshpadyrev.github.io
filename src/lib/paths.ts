@@ -1,6 +1,7 @@
 import { promises as fs } from 'fs';
 import path from 'path';
 
+import { getNoteSummaries, type NoteSummary } from './notes';
 import { getPostSummaries, type PostSummary } from './posts';
 import { getMarkdownSeo } from './seo';
 
@@ -35,6 +36,7 @@ export type PathConfig = {
   image: string;
   mainPost: PathPostConfig;
   additionalPosts: PathPostConfig[];
+  notes?: string[];
   additionalMaterials?: PathMaterial[];
   sections: PathSectionConfig[];
 };
@@ -79,6 +81,10 @@ const validatePath = (config: PathConfig, pathId: PathId) => {
     typeof config.metaDescription !== 'string' ||
     typeof config.image !== 'string' ||
     !Array.isArray(config.additionalPosts) ||
+    (config.notes !== undefined &&
+      (!Array.isArray(config.notes) ||
+        !config.notes.every((id) => typeof id === 'string' && isSafePostId(id)) ||
+        new Set(config.notes).size !== config.notes.length)) ||
     (config.additionalMaterials !== undefined &&
       (!Array.isArray(config.additionalMaterials) ||
         !config.additionalMaterials.every(
@@ -140,6 +146,21 @@ export const getPathPosts = async (pathId: PathId) => {
     mainPost: resolvePost(config.mainPost),
     additionalPosts: config.additionalPosts.map(resolvePost),
   };
+};
+
+export const getPathNotes = async (pathId: PathId): Promise<NoteSummary[]> => {
+  const [config, notes] = await Promise.all([getPathConfig(pathId), getNoteSummaries()]);
+  const notesById = new Map(notes.map((note) => [note.id, note]));
+
+  return (config.notes ?? []).map((id) => {
+    const note = notesById.get(id);
+
+    if (!note) {
+      throw new Error(`Не найдена заметка пути ${pathId}: ${id}`);
+    }
+
+    return note;
+  });
 };
 
 const getNobleEightfoldConfig = async (): Promise<PathSectionConfig[]> => {

@@ -4,6 +4,7 @@ const useLogic = (props: Props) => {
   const {
     additionalMaterials = [],
     additionalPostTrailingSlash = false,
+    notes = [],
     reduceMotion = false,
     sections = [],
   } = props;
@@ -14,6 +15,7 @@ const useLogic = (props: Props) => {
   return {
     additionalMaterials,
     additionalPostTrailingSlash,
+    notes,
     postHref,
     reduceMotion,
     sections,

@@ -14,6 +14,7 @@ const useRender = (
   const {
     additionalMaterials,
     additionalPostTrailingSlash,
+    notes,
     postHref,
     reduceMotion,
     sections,
@@ -137,6 +138,33 @@ const useRender = (
             </div>
           </section>
         ))}
+
+        {notes.length > 0 ? (
+          <section className={style.section}>
+            <div className="flex items-center gap-4">
+              <h2 className="font-display text-2xl sm:text-3xl">Заметки</h2>
+              <span className="h-px flex-1 bg-[#d8c9b6]" />
+            </div>
+
+            <div className={style.cards}>
+              {notes.map((note) => (
+                <Link
+                  key={note.id}
+                  href={`/notes/${note.id}`}
+                  className="group flex min-h-32 items-center justify-between gap-5 rounded-[24px] border border-white/70 bg-white/60 p-6 shadow-[0_18px_45px_rgba(31,26,18,0.1)] transition hover:-translate-y-1 hover:border-[#1f1a12]/30 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1f1a12]"
+                >
+                  <h3 className="text-lg font-semibold leading-snug">{note.title}</h3>
+                  <span
+                    aria-hidden="true"
+                    className="text-2xl text-[#7b6a55] transition group-hover:translate-x-1"
+                  >
+                    →
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         {additionalMaterials.length > 0 ? (
           <section className={style.section}>
