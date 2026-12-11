@@ -119,7 +119,7 @@
       {
         "id": "sutras",
         "title": "Сутры",
-        "texts": ["sutra-heart"]
+        "texts": ["sutra-one-page", "sutra-heart"]
       }
     ]
   }
