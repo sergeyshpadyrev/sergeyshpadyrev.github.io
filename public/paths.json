@@ -101,6 +101,11 @@
     ],
     "sections": [
       {
+        "id": "sutras",
+        "title": "Сутры",
+        "texts": ["sutra-one-page", "sutra-heart"]
+      },
+      {
         "id": "right-action",
         "title": "Памятования",
         "texts": [
@@ -115,11 +120,6 @@
           "eightfold-path",
           "eight-worldly-concerns"
         ]
-      },
-      {
-        "id": "sutras",
-        "title": "Сутры",
-        "texts": ["sutra-one-page", "sutra-heart"]
       }
     ]
   }
