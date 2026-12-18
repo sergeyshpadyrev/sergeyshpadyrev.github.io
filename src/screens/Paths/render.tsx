@@ -35,7 +35,11 @@ const useRender = (
 
         <section className={style.grid} aria-label="Пути учения">
           {logic.paths.map((path) => (
-            <Link key={path.href} href={path.href} className={style.card}>
+            <Link
+              key={path.href}
+              href={path.href}
+              className={`${style.card}${path.centered ? ` ${style.centeredCard}` : ''}`}
+            >
               <div className={style.visual} aria-hidden="true">
                 <Image
                   src={path.image}

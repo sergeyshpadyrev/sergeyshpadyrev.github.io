@@ -28,6 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: absoluteUrl('/videos/'), changeFrequency: 'monthly', priority: 0.8 },
     { url: absoluteUrl('/paths/'), changeFrequency: 'monthly', priority: 0.8 },
     { url: absoluteUrl('/paths/self-management/'), changeFrequency: 'monthly', priority: 0.7 },
+    { url: absoluteUrl('/paths/consciousness/'), changeFrequency: 'monthly', priority: 0.7 },
     { url: absoluteUrl('/paths/noble-eightfold/'), changeFrequency: 'monthly', priority: 0.7 },
   ];
 

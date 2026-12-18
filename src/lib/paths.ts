@@ -25,7 +25,7 @@ export type PathMaterial = {
   url: string;
 };
 
-export type PathId = 'self-management' | 'noble-eightfold';
+export type PathId = 'self-management' | 'consciousness' | 'noble-eightfold';
 
 export type PathConfig = {
   title: string;
@@ -42,6 +42,8 @@ export type PathConfig = {
 };
 
 type PathsConfig = Record<PathId, PathConfig>;
+
+const pathOrder: PathId[] = ['self-management', 'noble-eightfold', 'consciousness'];
 
 export type PathCard = Pick<PathConfig, 'description' | 'result' | 'image'> & {
   href: string;
@@ -107,6 +109,7 @@ export const getPathsConfig = async (): Promise<PathsConfig> => {
   const config = JSON.parse(content) as PathsConfig;
 
   validatePath(config['self-management'], 'self-management');
+  validatePath(config.consciousness, 'consciousness');
   validatePath(config['noble-eightfold'], 'noble-eightfold');
 
   return config;
@@ -120,12 +123,12 @@ export const getPathConfig = async (pathId: PathId) => {
 export const getPathCards = async (): Promise<PathCard[]> => {
   const config = await getPathsConfig();
 
-  return (Object.entries(config) as [PathId, PathConfig][]).map(([id, pathConfig]) => ({
+  return pathOrder.map((id) => ({
     href: `/paths/${id}`,
-    title: pathConfig.title,
-    description: pathConfig.description,
-    result: pathConfig.result,
-    image: pathConfig.image,
+    title: config[id].title,
+    description: config[id].description,
+    result: config[id].result,
+    image: config[id].image,
   }));
 };
 

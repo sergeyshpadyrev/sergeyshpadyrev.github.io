@@ -24,6 +24,25 @@
     ],
     "sections": []
   },
+  "consciousness": {
+    "title": "Сознание",
+    "description": "Философия сознания: квалиа, солипсизм, панпсихизм и природа субъективной реальности",
+    "metaDescription": "Эссе Сергея Шпадырева о сознании, квалиа, солипсизме, панпсихизме и природе субъективной реальности.",
+    "image": "/images/poster27.webp",
+    "mainPost": {
+      "id": "19_consciousness",
+      "image": "/images/poster1.webp"
+    },
+    "additionalPosts": [
+      { "id": "45_pythagoras_genius", "image": "/images/poster28.webp" },
+      { "id": "44_universe_rendering", "image": "/images/poster27.webp" },
+      { "id": "49_cosmopsyhism", "image": "/images/poster32.webp" },
+      { "id": "48_soul", "image": "/images/poster31.webp" },
+      { "id": "35_one_actor_theatre", "image": "/images/poster19.webp" },
+      { "id": "75_chain_of_dreams", "image": "/images/poster56.webp" }
+    ],
+    "sections": []
+  },
   "noble-eightfold": {
     "title": "Избавление от страданий",
     "description": "Воспроизводимый путь от страдания к спокойствию через мудрость, нравственность и дисциплину ума",

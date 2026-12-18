@@ -16,6 +16,7 @@ const useStyle = () => ({
   grid: 'grid gap-5 lg:grid-cols-2 lg:gap-7',
   card:
     'group relative flex min-h-[32rem] flex-col overflow-hidden rounded-[2rem] border border-white/80 bg-white/55 p-6 shadow-[0_24px_70px_rgba(55,43,28,0.12)] backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border-white hover:bg-white/70 hover:shadow-[0_30px_80px_rgba(55,43,28,0.18)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#704b31] focus-visible:ring-offset-4 focus-visible:ring-offset-[#f6f1e8] motion-reduce:transform-none motion-reduce:transition-none sm:p-8',
+  centeredCard: 'lg:col-span-2 lg:w-[calc(50%-0.875rem)] lg:justify-self-center',
   visual: 'relative my-10 overflow-hidden rounded-2xl shadow-[0_20px_50px_rgba(55,43,28,0.16)]',
   image:
     'aspect-[16/9] h-auto w-full object-cover transition duration-500 group-hover:scale-[1.02] motion-reduce:transform-none motion-reduce:transition-none',
