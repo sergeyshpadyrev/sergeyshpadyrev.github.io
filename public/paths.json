@@ -26,7 +26,7 @@
   },
   "consciousness": {
     "title": "Сознание",
-    "description": "Философия сознания: квалиа, солипсизм, панпсихизм и природа субъективной реальности",
+    "description": "Путь к пониманию собственного сознания и одушевлённости всего мира",
     "metaDescription": "Эссе Сергея Шпадырева о сознании, квалиа, солипсизме, панпсихизме и природе субъективной реальности.",
     "image": "/images/poster27.webp",
     "mainPost": {
@@ -39,7 +39,39 @@
       { "id": "49_cosmopsyhism", "image": "/images/poster32.webp" },
       { "id": "48_soul", "image": "/images/poster31.webp" },
       { "id": "35_one_actor_theatre", "image": "/images/poster19.webp" },
+      { "id": "61_hyperchaos_riders", "image": "/images/poster44.webp" },
+      { "id": "23_filiokve", "image": "/images/poster6.webp" },
       { "id": "75_chain_of_dreams", "image": "/images/poster56.webp" }
+    ],
+    "sections": []
+  },
+  "meaning-geometry": {
+    "title": "Геометрия смыслов",
+    "description": "Путь к пониманию мира языка, математики и символов, в котором обитают кибернетические духи",
+    "metaDescription": "Эссе Сергея Шпадырева о языке, символах, пространстве смыслов, информационных духах и природе абстракций.",
+    "image": "/images/poster42.webp",
+    "mainPost": {
+      "id": "47_space_of_thoughts",
+      "image": "/images/poster30.webp"
+    },
+    "additionalPosts": [
+      { "id": "50_spaces", "image": "/images/poster33.webp" },
+      { "id": "56_symbols", "image": "/images/poster39.webp" },
+      { "id": "42_nomina_nuda", "image": "/images/poster25.webp" },
+      { "id": "46_spirit_evolution", "image": "/images/poster29.webp" },
+      { "id": "29_leviathans", "image": "/images/poster14.webp" },
+      { "id": "43_no_foundations", "image": "/images/poster26.webp" },
+      { "id": "24_multiverse_trees", "image": "/images/poster10.webp" },
+      { "id": "25_universe_management", "image": "/images/poster11.webp" },
+      { "id": "33_darth_vader_ethics", "image": "/images/poster17.webp" },
+      { "id": "59_fractals", "image": "/images/poster42.webp" },
+      { "id": "51_object_oriented", "image": "/images/poster34.webp" },
+      { "id": "20_west_and_east", "image": "/images/poster2.webp" },
+      { "id": "22_euler_church_mandelbrot", "image": "/images/poster5.webp" },
+      { "id": "26_word_of_god", "image": "/images/poster12.webp" },
+      { "id": "40_group_theory", "image": "/images/poster23.webp" },
+      { "id": "32_binary_code", "image": "/images/poster16.webp" },
+      { "id": "41_lambda_lisp_lojban", "image": "/images/poster24.webp" }
     ],
     "sections": []
   },
@@ -60,7 +92,8 @@
       { "id": "58_cyberbuddha", "image": "/images/poster41.png" },
       { "id": "67_retroreasons", "image": "/images/poster48.webp" },
       { "id": "73_reincarnation", "image": "/images/poster54.webp" },
-      { "id": "34_dzen_programming", "image": "/images/poster18.webp" }
+      { "id": "34_dzen_programming", "image": "/images/poster18.webp" },
+      { "id": "21_dzen_loops", "image": "/images/poster3.webp" }
     ],
     "notes": [
       "03_not_advaitist",

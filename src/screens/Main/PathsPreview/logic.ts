@@ -1,7 +1,7 @@
 import type { Props } from './types';
 
 const useLogic = (props: Props) => ({
-  paths: props.paths.filter((path) => path.href !== '/paths/consciousness'),
+  paths: props.paths.slice(0, 2),
 });
 
 export default useLogic;

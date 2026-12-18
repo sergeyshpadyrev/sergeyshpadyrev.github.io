@@ -25,7 +25,11 @@ export type PathMaterial = {
   url: string;
 };
 
-export type PathId = 'self-management' | 'consciousness' | 'noble-eightfold';
+export type PathId =
+  | 'self-management'
+  | 'consciousness'
+  | 'noble-eightfold'
+  | 'meaning-geometry';
 
 export type PathConfig = {
   title: string;
@@ -43,7 +47,12 @@ export type PathConfig = {
 
 type PathsConfig = Record<PathId, PathConfig>;
 
-const pathOrder: PathId[] = ['self-management', 'noble-eightfold', 'consciousness'];
+const pathOrder: PathId[] = [
+  'self-management',
+  'noble-eightfold',
+  'consciousness',
+  'meaning-geometry',
+];
 
 export type PathCard = Pick<PathConfig, 'description' | 'result' | 'image'> & {
   href: string;
@@ -111,6 +120,7 @@ export const getPathsConfig = async (): Promise<PathsConfig> => {
   validatePath(config['self-management'], 'self-management');
   validatePath(config.consciousness, 'consciousness');
   validatePath(config['noble-eightfold'], 'noble-eightfold');
+  validatePath(config['meaning-geometry'], 'meaning-geometry');
 
   return config;
 };
