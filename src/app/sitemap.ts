@@ -21,6 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: absoluteUrl('/'), changeFrequency: 'weekly', priority: 1 },
+    { url: absoluteUrl('/about/'), changeFrequency: 'monthly', priority: 0.7 },
     { url: absoluteUrl('/manifest/'), changeFrequency: 'monthly', priority: 0.9 },
     { url: absoluteUrl('/posts/'), changeFrequency: 'weekly', priority: 0.9 },
     { url: absoluteUrl('/notes/'), changeFrequency: 'weekly', priority: 0.9 },
@@ -31,6 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: absoluteUrl('/paths/consciousness/'), changeFrequency: 'monthly', priority: 0.7 },
     { url: absoluteUrl('/paths/meaning-geometry/'), changeFrequency: 'monthly', priority: 0.7 },
     { url: absoluteUrl('/paths/noble-eightfold/'), changeFrequency: 'monthly', priority: 0.7 },
+    { url: absoluteUrl('/family/'), changeFrequency: 'monthly', priority: 0.7 },
   ];
 
   return [

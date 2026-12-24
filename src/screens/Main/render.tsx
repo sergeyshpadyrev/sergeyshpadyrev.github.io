@@ -3,6 +3,7 @@ import type useStyle from './style';
 import type { Props } from './types';
 
 import BooksSection from './BooksSection';
+import AboutSection from './AboutSection';
 import ChannelsSection from './ChannelsSection';
 import CourseSection from './CourseSection';
 import DevelopmentSection from './DevelopmentSection';
@@ -39,6 +40,7 @@ const useRender = (
         <MusicSection />
         <DevelopmentSection projects={props.developmentProjects} />
         <ChannelsSection />
+        <AboutSection />
       </div>
     </main>
   );
