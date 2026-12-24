@@ -2,7 +2,7 @@ const useLogic = () => ({
   links: [
     {
       href: '/about',
-      title: 'Обо мне',
+      title: 'Личная история',
       description: 'Личная история, взгляды и интересы',
     },
     {

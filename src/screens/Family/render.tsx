@@ -1,17 +1,11 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from 'next/link';
-import { Children, isValidElement, type HTMLAttributes, type ReactElement } from 'react';
 import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
-import MermaidDiagram from './MermaidDiagram';
+import FamilyTree from './FamilyTree';
 import type useLogic from './logic';
 import type { Props } from './types';
-
-type CodeElementProps = {
-  children?: React.ReactNode;
-  className?: string;
-};
 
 const resolveFamilyHref = (href?: string) =>
   href?.startsWith('family/') ? `/${href}` : href;
@@ -66,22 +60,16 @@ const markdownComponents: Components = {
       </a>
     );
   },
-  pre: ({ children }: HTMLAttributes<HTMLPreElement>) => {
-    const child = Children.only(children) as ReactElement<CodeElementProps>;
-
-    if (isValidElement(child) && child.props.className === 'language-mermaid') {
-      return <MermaidDiagram chart={String(child.props.children).trim()} />;
-    }
-
-    return <pre className="overflow-auto rounded-2xl bg-[#1f1a12] p-4 text-sm text-white">{children}</pre>;
-  },
+  pre: ({ children }) => (
+    <pre className="overflow-auto rounded-2xl bg-[#1f1a12] p-4 text-sm text-white">{children}</pre>
+  ),
 };
 
 const useRender = (props: Props, logic: ReturnType<typeof useLogic>) => {
   void props;
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-[#f6f1e8] text-[#1f1a12]">
+    <main className="relative min-h-screen overflow-clip bg-[#f6f1e8] text-[#1f1a12]">
     <div className="pointer-events-none absolute -left-24 top-[-10rem] h-[28rem] w-[28rem] rounded-full bg-[#f2c07d]/50 blur-[120px] float-slow" />
     <div className="pointer-events-none absolute right-[-12rem] top-32 h-[30rem] w-[30rem] rounded-full bg-[#c9d9c1]/60 blur-[140px]" />
 
@@ -93,6 +81,8 @@ const useRender = (props: Props, logic: ReturnType<typeof useLogic>) => {
       <header>
         <h1 className="font-display text-4xl sm:text-5xl">Семейное древо</h1>
       </header>
+
+      <FamilyTree />
 
       <article className="space-y-6 rounded-[32px] border border-white/70 bg-white/60 p-5 shadow-[0_28px_70px_rgba(31,26,18,0.12)] sm:p-10">
         <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>

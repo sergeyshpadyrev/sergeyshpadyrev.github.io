@@ -1,0 +1,41 @@
+.canvas {
+  position: relative;
+  container-type: inline-size;
+  background: radial-gradient(ellipse, #e3eadb, transparent 74%);
+}
+
+.card {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 6.1%;
+  height: 4.55%;
+  padding: 0 .16cqw;
+  border: max(1px, .04cqw) solid #a7af98;
+  border-radius: .42cqw;
+  background: #fffdf9;
+  box-shadow: 0 .09cqw .23cqw #37261116;
+  font-size: .47cqw;
+  line-height: 1.14;
+  font-weight: 600;
+  text-wrap: balance;
+  cursor: pointer;
+}
+
+.card span {
+  display: block;
+  margin-top: .1cqw;
+  font-size: .42cqw;
+  font-weight: 400;
+}
+
+.card[data-state='related'] {
+  border-color: #b24a19;
+  background: #ffe1b2;
+}
+
+.card[data-state='active'] {
+  background: #234438;
+  border-color: #234438;
+  color: white;
+  box-shadow: 0 0 0 .08cqw #fff, 0 0 0 .15cqw #b24a19;
+}
