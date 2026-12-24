@@ -298,16 +298,18 @@ https://1418museum.ru/heroes/55161206/?SEARCH=Y
 
 ### Шпадырева Валерия Вадимовна
 
-- [20180717-102737.jpg](family/documents/Polsova-Emma/20180717-102737.jpg)
+- [20180717-102403.jpg](family/documents/Polsova-Emma/20180717-102403.jpg)
 
 ### Эмма Адольфовна (Иделевна) Шпадырева (Польсова)
+
+- [PolsovaEmma.jpg](family/documents/Polsova-Emma/PolsovaEmma.jpg)
 
 - [delo1.jpeg](family/documents/Polsova-Emma/delo1.jpeg)
 - [delo2.jpeg](family/documents/Polsova-Emma/delo2.jpeg)
 - [delo3.jpeg](family/documents/Polsova-Emma/delo3.jpeg)
 - [delo4.jpeg](family/documents/Polsova-Emma/delo4.jpeg)
 - [delo5.jpeg](family/documents/Polsova-Emma/delo5.jpeg)
-- [PolsovaEmma.jpg](family/documents/Polsova-Emma/PolsovaEmma.jpg)
+
 - [PolsovaEmmaEyga.png](family/documents/Polsova-Emma/PolsovaEmmaEyga.png)
 - [PolsovaEmmaPasport.jpg](family/documents/Polsova-Emma/PolsovaEmmaPasport.jpg)
 - [PolsovaEmmaSpravka.jpg](family/documents/Polsova-Emma/PolsovaEmmaSpravka.jpg)
@@ -317,6 +319,9 @@ https://1418museum.ru/heroes/55161206/?SEARCH=Y
 - [20180717-101840.jpg](family/documents/Polsova-Emma/20180717-101840.jpg)
 - [20180717-101941.jpg](family/documents/Polsova-Emma/20180717-101941.jpg)
 - [20180717-102123.jpg](family/documents/Polsova-Emma/20180717-102123.jpg)
+
+- [20180717-102730.jpg](family/documents/Polsova-Emma/20180717-102730.jpg)
+- [20180717-102737.jpg](family/documents/Polsova-Emma/20180717-102737.jpg)
 - [20180717-103023.jpg](family/documents/Polsova-Emma/20180717-103023.jpg)
 - [20180717-103031.jpg](family/documents/Polsova-Emma/20180717-103031.jpg)
 - [20180717-103123.jpg](family/documents/Polsova-Emma/20180717-103123.jpg)
