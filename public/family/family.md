@@ -1,8 +1,13 @@
+Дерево составлено Сергеем Шпадыревым в 2026 году для своих потомков.
+
+По [этой ссылке](family/family.json) доступны сырые JSON-данные для дерева.
+
 ## Населённые пункты
 
 В дереве встречаются следующие населённые пункты:
 
 - Глебовка - село Чембарского уезда Пензенской губернии, оно же Никольское, ныне Башмаковский район Пензенской области
+- Башмаково - селов в Пензенской области рядом с Глебовкой
 - Солоки - село в Литве, ныне Салакас
 - Перья - село в Касимовском уезде Рязанской губернии, ныне село Перво Касимовского района Рязанской области
 - Кондоль - село в Пензенской области
@@ -21,25 +26,23 @@
 - 1646 Переписная книга Волконского РГАДА, ф. 1209, оп. 1, д. 532
 - 1628–1629 Писцовая и межевая книга Воейкова РГАДА, ф. 1209, оп. 1, д. 533, л. 877–1291 (первое упоминание села Перья)
 
-## Документы
+## Перепеси Глебовки
 
-### Перепеси Глебовки
-
-#### 1748
+### 1748
 
 - [1.jpg](family/documents/RS-Glebovka-1748/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1748/2.jpg)
 - [3.jpg](family/documents/RS-Glebovka-1748/3.jpg)
 - [4.jpg](family/documents/RS-Glebovka-1748/4.jpg)
 
-#### 1762
+### 1762
 
 - [1.jpg](family/documents/RS-Glebovka-1762/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1762/2.jpg)
 - [3.jpg](family/documents/RS-Glebovka-1762/3.jpg)
 - [4.jpg](family/documents/RS-Glebovka-1762/4.jpg)
 
-#### 1782
+### 1782
 
 - [1.jpg](family/documents/RS-Glebovka-1782/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1782/2.jpg)
@@ -48,7 +51,7 @@
 - [5.jpg](family/documents/RS-Glebovka-1782/5.jpg)
 - [6.jpg](family/documents/RS-Glebovka-1782/6.jpg)
 
-#### 1795
+### 1795
 
 - [1.jpg](family/documents/RS-Glebovka-1795/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1795/2.jpg)
@@ -57,14 +60,14 @@
 - [5.jpg](family/documents/RS-Glebovka-1795/5.jpg)
 - [6.jpg](family/documents/RS-Glebovka-1795/6.jpg)
 
-#### 1811
+### 1811
 
 - [1.jpg](family/documents/RS-Glebovka-1811/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1811/2.jpg)
 - [3.jpg](family/documents/RS-Glebovka-1811/3.jpg)
 - [4.jpg](family/documents/RS-Glebovka-1811/4.jpg)
 
-#### 1834
+### 1834
 
 - [1.jpg](family/documents/RS-Glebovka-1834/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1834/2.jpg)
@@ -72,7 +75,7 @@
 - [4.jpg](family/documents/RS-Glebovka-1834/4.jpg)
 - [5.jpg](family/documents/RS-Glebovka-1834/5.jpg)
 
-#### 1850
+### 1850
 
 - [1.jpg](family/documents/RS-Glebovka-1850/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1850/2.jpg)
@@ -90,7 +93,7 @@
 - [14.jpg](family/documents/RS-Glebovka-1850/14.jpg)
 - [15.jpg](family/documents/RS-Glebovka-1850/15.jpg)
 
-#### 1858
+### 1858
 
 - [1.jpg](family/documents/RS-Glebovka-1858/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1858/2.jpg)
@@ -102,7 +105,7 @@
 - [8.jpg](family/documents/RS-Glebovka-1858/8.jpg)
 - [9.jpg](family/documents/RS-Glebovka-1858/9.jpg)
 
-#### 1883
+### 1883
 
 - [1.jpg](family/documents/RS-Glebovka-1883/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1883/2.jpg)
@@ -113,7 +116,7 @@
 - [7.jpg](family/documents/RS-Glebovka-1883/7.jpg)
 - [8.jpg](family/documents/RS-Glebovka-1883/8.jpg)
 
-#### 1901
+### 1901
 
 - [1.jpg](family/documents/RS-Glebovka-1901/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-1901/2.jpg)
@@ -123,7 +126,7 @@
 - [6.jpg](family/documents/RS-Glebovka-1901/6.jpg)
 - [7.jpg](family/documents/RS-Glebovka-1901/7.jpg)
 
-#### Расшифровки
+### Расшифровки
 
 - [1.jpg](family/documents/RS-Glebovka-rasshifrovki/1.jpg)
 - [2.jpg](family/documents/RS-Glebovka-rasshifrovki/2.jpg)
@@ -132,58 +135,12 @@
 - [5.jpg](family/documents/RS-Glebovka-rasshifrovki/5.jpg)
 - [6.jpg](family/documents/RS-Glebovka-rasshifrovki/6.jpg)
 
-### Документы Польсовых
-
-#### Эмма Польсова
-
-- [20180717-101614.jpg](family/documents/Polsova-Emma/20180717-101614.jpg)
-- [20180717-101757.jpg](family/documents/Polsova-Emma/20180717-101757.jpg)
-- [20180717-101840.jpg](family/documents/Polsova-Emma/20180717-101840.jpg)
-- [20180717-101941.jpg](family/documents/Polsova-Emma/20180717-101941.jpg)
-- [20180717-102123.jpg](family/documents/Polsova-Emma/20180717-102123.jpg)
-- [20180717-102403.jpg](family/documents/Polsova-Emma/20180717-102403.jpg)
-- [20180717-102730.jpg](family/documents/Polsova-Emma/20180717-102730.jpg)
-- [20180717-102737.jpg](family/documents/Polsova-Emma/20180717-102737.jpg)
-- [20180717-103023.jpg](family/documents/Polsova-Emma/20180717-103023.jpg)
-- [20180717-103031.jpg](family/documents/Polsova-Emma/20180717-103031.jpg)
-- [20180717-103123.jpg](family/documents/Polsova-Emma/20180717-103123.jpg)
-- [20180717-103130.jpg](family/documents/Polsova-Emma/20180717-103130.jpg)
-- [20180717-103207.jpg](family/documents/Polsova-Emma/20180717-103207.jpg)
-- [20180717-104407.jpg](family/documents/Polsova-Emma/20180717-104407.jpg)
-- [20180717-104428.jpg](family/documents/Polsova-Emma/20180717-104428.jpg)
-- [delo1.jpeg](family/documents/Polsova-Emma/delo1.jpeg)
-- [delo2.jpeg](family/documents/Polsova-Emma/delo2.jpeg)
-- [delo3.jpeg](family/documents/Polsova-Emma/delo3.jpeg)
-- [delo4.jpeg](family/documents/Polsova-Emma/delo4.jpeg)
-- [delo5.jpeg](family/documents/Polsova-Emma/delo5.jpeg)
-- [PolsovaEmma.jpg](family/documents/Polsova-Emma/PolsovaEmma.jpg)
-- [PolsovaEmmaEyga.png](family/documents/Polsova-Emma/PolsovaEmmaEyga.png)
-- [PolsovaEmmaPasport.jpg](family/documents/Polsova-Emma/PolsovaEmmaPasport.jpg)
-- [PolsovaEmmaSpravka.jpg](family/documents/Polsova-Emma/PolsovaEmmaSpravka.jpg)
-
-#### Польсовы
-
-- [girsh-death.png](family/documents/Polsovy/girsh-death.png)
-- [grave-moshe.png](family/documents/Polsovy/grave-moshe.png)
-- [isaak-palsov2.jpeg](family/documents/Polsovy/isaak-palsov2.jpeg)
-- [mickel-girsh.png](family/documents/Polsovy/mickel-girsh.png)
-- [mikhel-girsh.png](family/documents/Polsovy/mikhel-girsh.png)
-- [palsov1.jpeg](family/documents/Polsovy/palsov1.jpeg)
-- [palsov2.jpeg](family/documents/Polsovy/palsov2.jpeg)
-
-- [PolsovAdolfBiznes2.jpg](family/documents/Polsovy/PolsovAdolfBiznes2.jpg)
-- [PolsovAdolfBiznes.jpg](family/documents/Polsovy/PolsovAdolfBiznes.jpg)
-- [RivkaLapayke.jpg](family/documents/Polsovy/RivkaLapayke.jpg)
-- [salakas.png](family/documents/Polsovy/salakas.png)
-
-- [yad-vashem.png](family/documents/Polsovy/yad-vashem.png)
-
 ### Дополнительные документы
 
 - [Перепись Перьев 1710 года](family/documents/peria-1710.pdf)
 - [Выписка о доме Эммы](family/documents/Polsova-Emma/house1.pdf)
 - [Выписка о доме Эммы](family/documents/Polsova-Emma/house2.pdf)
-- [Заявление Эммы](family/documents/Polsova-Emma/PolsovaEmmaZayavlenie.pdf)
+- [Заявление Эммы в институт](family/documents/Polsova-Emma/PolsovaEmmaZayavlenie.pdf)
 
 ## Дополнительная информация
 
@@ -193,6 +150,8 @@
 - Дата смерти: январь 1942 года.
 
 - https://infoportal.co.il/iportal/Our_Projects/JBLWS/List/tmp/Blokadniki_list_00025549-032917.4.xlsx
+
+- [girsh-death.png](family/documents/Polsovy/girsh-death.png)
 
 ### Дмитрий Андреевич Шпадырев
 
@@ -223,6 +182,7 @@ https://1418museum.ru/heroes/55161206/?SEARCH=Y
 
 - [uzef-death.png](family/documents/Polsovy/uzef-death.png)
 - [Справка из дома Адольфа и Эммы](family/documents/Polsova-Emma/PolsovyAdolfEmmaYuzef.pdf)
+- [yad-vashem.png](family/documents/Polsovy/yad-vashem.png)
 
 ### Моисей Пальсов
 
@@ -235,6 +195,8 @@ https://1418museum.ru/heroes/55161206/?SEARCH=Y
 - Место на кладбище: участок א, ряд 7, место 11.
 
 - https://jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_ISRAEL_0142515
+
+- [grave-moshe.png](family/documents/Polsovy/grave-moshe.png)
 
 ### Мойша Гирш Лапайке
 
@@ -333,3 +295,45 @@ https://1418museum.ru/heroes/55161206/?SEARCH=Y
 ### Нина Сергеевна Шпадырева
 
 - [ShpadyrevaNina.jpg](family/documents/Shpadyrevy/ShpadyrevaNina.jpg)
+
+### Шпадырева Валерия Вадимовна
+
+- [20180717-102737.jpg](family/documents/Polsova-Emma/20180717-102737.jpg)
+
+### Эмма Адольфовна (Иделевна) Шпадырева (Польсова)
+
+- [delo1.jpeg](family/documents/Polsova-Emma/delo1.jpeg)
+- [delo2.jpeg](family/documents/Polsova-Emma/delo2.jpeg)
+- [delo3.jpeg](family/documents/Polsova-Emma/delo3.jpeg)
+- [delo4.jpeg](family/documents/Polsova-Emma/delo4.jpeg)
+- [delo5.jpeg](family/documents/Polsova-Emma/delo5.jpeg)
+- [PolsovaEmma.jpg](family/documents/Polsova-Emma/PolsovaEmma.jpg)
+- [PolsovaEmmaEyga.png](family/documents/Polsova-Emma/PolsovaEmmaEyga.png)
+- [PolsovaEmmaPasport.jpg](family/documents/Polsova-Emma/PolsovaEmmaPasport.jpg)
+- [PolsovaEmmaSpravka.jpg](family/documents/Polsova-Emma/PolsovaEmmaSpravka.jpg)
+
+- [20180717-101614.jpg](family/documents/Polsova-Emma/20180717-101614.jpg)
+- [20180717-101757.jpg](family/documents/Polsova-Emma/20180717-101757.jpg)
+- [20180717-101840.jpg](family/documents/Polsova-Emma/20180717-101840.jpg)
+- [20180717-101941.jpg](family/documents/Polsova-Emma/20180717-101941.jpg)
+- [20180717-102123.jpg](family/documents/Polsova-Emma/20180717-102123.jpg)
+- [20180717-103023.jpg](family/documents/Polsova-Emma/20180717-103023.jpg)
+- [20180717-103031.jpg](family/documents/Polsova-Emma/20180717-103031.jpg)
+- [20180717-103123.jpg](family/documents/Polsova-Emma/20180717-103123.jpg)
+- [20180717-103130.jpg](family/documents/Polsova-Emma/20180717-103130.jpg)
+- [20180717-103207.jpg](family/documents/Polsova-Emma/20180717-103207.jpg)
+- [20180717-104407.jpg](family/documents/Polsova-Emma/20180717-104407.jpg)
+- [20180717-104428.jpg](family/documents/Polsova-Emma/20180717-104428.jpg)
+
+### Польсовы
+
+- [isaak-palsov2.jpeg](family/documents/Polsovy/isaak-palsov2.jpeg)
+- [mickel-girsh.png](family/documents/Polsovy/mickel-girsh.png)
+- [mikhel-girsh.png](family/documents/Polsovy/mikhel-girsh.png)
+- [palsov1.jpeg](family/documents/Polsovy/palsov1.jpeg)
+- [palsov2.jpeg](family/documents/Polsovy/palsov2.jpeg)
+
+- [PolsovAdolfBiznes2.jpg](family/documents/Polsovy/PolsovAdolfBiznes2.jpg)
+- [PolsovAdolfBiznes.jpg](family/documents/Polsovy/PolsovAdolfBiznes.jpg)
+- [RivkaLapayke.jpg](family/documents/Polsovy/RivkaLapayke.jpg)
+- [salakas.png](family/documents/Polsovy/salakas.png)

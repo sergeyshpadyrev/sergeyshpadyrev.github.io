@@ -6,34 +6,17 @@ import type { Props } from './types';
 const year = (date?: string) => date?.match(/\d{4}/)?.[0];
 
 const useRender = (_: Props, logic: ReturnType<typeof useLogic>, styles: ReturnType<typeof useStyle>) => {
-  const { viewport, zoom, resize, active, related, setHover, selected, setSelected,
-    query, setQuery, matches, find, reset } = logic;
+  const { viewport, zoom, resize, active, related, setHover, selected, setSelected, reset } = logic;
 
   return (
     <section aria-label="Родственные связи" className="rounded-3xl border border-white bg-white/60 shadow-xl shadow-black/5"
       onKeyDown={event => { if (event.key === 'Escape') reset(); }}>
-      <div className="flex flex-wrap items-center justify-between gap-3 p-3 sm:p-5">
-        <div className="relative z-10 min-w-0 flex-1 basis-60 sm:max-w-sm">
-          <input type="search" aria-label="Поиск по имени или фамилии" placeholder="Имя или фамилия"
-            className="w-full rounded-full border border-[#887963] bg-white px-5 py-2"
-            value={query} onChange={event => setQuery(event.target.value)} />
-          {query.trim() && (
-            <div className="absolute top-full mt-2 max-h-60 w-full overflow-auto rounded-xl bg-white p-2 shadow-xl">
-              {!matches.length && <p role="status">Никого не найдено</p>}
-              {matches.map(person => (
-                <button type="button" key={person.id} className="block w-full cursor-pointer p-2 text-left hover:bg-[#edf1e8]"
-                  onClick={() => find(person)}>{person.name} {year(person.birth)}</button>
-              ))}
-            </div>
-          )}
-        </div>
-        <div className="flex gap-2">
-          <button type="button" className="nav-pill cursor-pointer" onClick={reset}>Всё дерево</button>
-          <button type="button" className="nav-pill cursor-pointer disabled:opacity-40" aria-label="Уменьшить" disabled={zoom <= 1}
-            onClick={() => resize(Math.max(1, zoom / 1.6))}>−</button>
-          <button type="button" className="nav-pill cursor-pointer disabled:opacity-40" aria-label="Увеличить" disabled={zoom >= 16}
-            onClick={() => resize(Math.min(16, zoom * 1.6))}>+</button>
-        </div>
+      <div className="flex flex-wrap justify-end gap-2 p-3 sm:p-5">
+        <button type="button" className="nav-pill cursor-pointer" onClick={reset}>Всё дерево</button>
+        <button type="button" className="nav-pill cursor-pointer disabled:opacity-40" aria-label="Уменьшить" disabled={zoom <= 1}
+          onClick={() => resize(Math.max(1, zoom / 1.6))}>−</button>
+        <button type="button" className="nav-pill cursor-pointer disabled:opacity-40" aria-label="Увеличить" disabled={zoom >= 16}
+          onClick={() => resize(Math.min(16, zoom * 1.6))}>+</button>
       </div>
       <div ref={viewport} className="overflow-auto rounded-3xl" style={{ maxHeight: zoom > 1 ? '75svh' : undefined }}>
         <div className={styles.canvas} style={{ width: `${zoom * 100}%`, aspectRatio: `${width}/${height}` }}>
