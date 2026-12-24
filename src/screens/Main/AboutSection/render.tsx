@@ -22,7 +22,6 @@ const useRender = (
           <Link key={link.href} href={link.href} className={style.card}>
             <div className={style.cardContent}>
               <h3 className={style.cardTitle}>{link.title}</h3>
-              <p className={style.cardDescription}>{link.description}</p>
             </div>
             <span className={style.arrow} aria-hidden="true">
               →
